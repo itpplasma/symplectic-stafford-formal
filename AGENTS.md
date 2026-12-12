@@ -16,6 +16,15 @@
   obligations.
 - The paper source of truth is `itpplasma/symplectic-stafford`. Corrections
   found while formalizing go into its `docs/formal-proof-route-2026-09-30.md`.
-- Remaining release steps are human decisions: independent review, public
-  clean replay, Palomar registration and Zenodo release. See
+- Submit to the Palomar registry as soon as the formalization passes its
+  verification at a frozen commit (Chris, 12 December 2026). The other release
+  steps are human decisions: independent review, public clean replay and
+  Zenodo release. See
   `docs/release-runbook.md`.
+
+## Repository split
+
+Lean only. Research notes live in the research repository and the manuscript in
+the paper repository. Lean starts from an audited whole-proof candidate of the
+research repository, and in the paper phase it is iterated with the manuscript
+until every statement, hypothesis and proof step agrees.
